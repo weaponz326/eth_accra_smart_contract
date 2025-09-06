@@ -1,0 +1,10 @@
+{
+  "CounterModule#Counter": "0x0781e59d104ebC95c0bdbA10C5a6e93ca4B2D32C",
+  "PatientRegistryModule#PatientRegistry": "0xE29441980fb4e566Ab394640A523032CbB937025",
+  "ProviderRegistryModule#ProviderRegistry": "0x6c6C3984eF46FA62c89f14f747feAc0B55061747",
+  "AuditTrailModule#AuditTrail": "0xb7e425cC56e7E05D84ADca5BB39e9F8692EaDCEe",
+  "RecordsModule#Records": "0x1D66F04283Ce10bfD410564FbB65Cd24066D428e",
+  "BillingModule#Billing": "0x5fb9bC5a130f92BD04E41CadC746584dFB39EF82",
+  "ReferralSystemModule#ReferralSystem": "0xA54094C5E32F2D7f77A4ECFA560766F583515e2f",
+  "SubdomainRegistrarModule#SubdomainRegistrar": "0x0EB68d99B64286991d72E14d85885f2906159Fa8"
+}

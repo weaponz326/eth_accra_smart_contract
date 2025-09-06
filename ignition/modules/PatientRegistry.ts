@@ -1,6 +1,6 @@
 import { buildModule } from "@nomicfoundation/hardhat-ignition/modules";
 
-export default buildModule("AuditTrailModule", (m) => {
-  const auditTrail = m.contract("AuditTrail");
-  return { auditTrail };
+export default buildModule("PatientRegistryModule", (m) => {
+  const patientRegistry = m.contract("PatientRegistry");
+  return { patientRegistry };
 });
